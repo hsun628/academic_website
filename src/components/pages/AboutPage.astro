@@ -3,7 +3,7 @@ import { getEntry, render } from "astro:content";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { PAGES } from "../../config";
 
-if (PAGES.about.isActive === false) {
+if (PAGES.home.isActive === false) {
     return Astro.redirect("/404");
 }
 
@@ -13,12 +13,12 @@ const { Content: BioContent } = bioEntry
     : { Content: null };
 ---
 
-<BaseLayout title={PAGES.about.title}>
+<BaseLayout title={PAGES.home.title}>
     <div class="container-narrow">
         <header class="page-header">
-            <h1 class="page-title">{PAGES.about.title}</h1>
-            {PAGES.about.subtitle && (
-                <p class="page-subtitle">{PAGES.about.subtitle}</p>
+            <h1 class="page-title">{PAGES.home.title}</h1>
+            {PAGES.home.subtitle && (
+                <p class="page-subtitle">{PAGES.home.subtitle}</p>
             )}
         </header>
 
