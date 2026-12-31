@@ -4,6 +4,7 @@ institution: "National Taiwan University"
 description: "Course materials and resources for Introduction to Econometrics."
 tags:
   - "Econometrics"
+  - "R"
   - "Teaching"
 ---
 

@@ -1,13 +1,13 @@
 ---
 name: "陳品勳 (Edward)"
 avatar: "profile.jpg"
-shortBio: "You can call me hsun"
+shortBio: "You can call also me hsun"
 institution: "National Taiwan University"
 ---
 
 Hi, I am 陳品勳 (Edward), a first-year graduate school student in economics department, NTU. My research interest is experimental economics (behavioral), along with related topics in market design.
 
-For TA session students, the contact information is listed below. All teaching materials and course resources can be found in the `teaching` page.
+For TA session students, the contact information is listed below. All teaching materials and course resources can be found in the `Teaching` page.
 
 ## Contact
 
