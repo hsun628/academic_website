@@ -1,14 +1,14 @@
 import type { SiteConfig, ThemeConfig, SettingsConfig, UmamiAnalyticsConfig, AnalyticsConfig } from "../types";
 
 export const SITE: SiteConfig = {
-    website: "https://shannon.github.io/academic-portfolio-astro/",
-    author: "Claude Shannon",
-    desc: "Personal academic portfolio and blog of Claude Shannon, Father of Information Theory.",
-    title: "Claude Shannon",
-    ogImage: "shannon.webp",
+    website: "https://hsun628.github.io/academic-website/",
+    author: "Edward Chen (陳品勳)",
+    desc: "Personal academic website and teaching materials of Edward Chen.",
+    title: "Edward Chen",
+    ogImage: "profile.png",
     postPerPage: 5,
     favicon: "/favicon.svg",
-    lang: "en",
+    lang: "zh-TW",
 };
 
 export const THEME_CONFIG: ThemeConfig = {

@@ -1,28 +1,23 @@
 ---
-name: "Claude Shannon"
-avatar: "shannon.jpg"
-shortBio: "Mathematician and electrical engineer known as the 'Father of Information Theory'. Pioneer in digital computing and cryptography."
-institution: "MIT, Cambridge MA"
+name: "Edward Chen (陳品勳)"
+avatar: "profile.png"
+shortBio: "Teaching assistant for Statistics with Recitation at National Taiwan University."
+institution: "National Taiwan University"
 ---
 
-I am a mathematician and electrical engineer best known for founding **Information Theory**. My work in the late 1940s established the theoretical foundations of modern digital communications and computing.
+I am Edward Chen (陳品勳), a teaching assistant in statistics and R programming.
 
-## My Life
+This website collects my teaching materials, course resources, and academic information. I am especially interested in making statistical concepts and computational workflows accessible through clear examples, exercises, and reproducible R code.
 
-Born in Petoskey, Michigan on April 30, 1916, I showed an early aptitude for engineering and mathematics. After studying at the University of Michigan, I completed my PhD at MIT where I famously applied Boolean algebra to electrical circuits. My master's thesis on relay switching circuits is considered one of the most important master's theses ever written.
+## Current Teaching
 
-During World War, I worked at Bell Labs on fire control systems and cryptography, which led to my seminal work in information theory.
+- Statistics with Recitation (26F)
+- Weekly R lecture notes, example code, exercises, solutions, and quizzes
 
-## Current Work
+## Contact
 
-I continue to work on various problems at the intersection of mathematics, engineering, and computer science. My interests include artificial intelligence, pattern recognition, game theory, and the fundamental limits of computation.
+- Email: R15323005@ntu.edu.tw
+- Office hours: Tuesday 10:00-11:00 a.m.
+- Location: Room 649, Social Science Building
 
-I also enjoy juggling, unicycling, and playing the clarinet - I even built a juggling machine!
-
-## Research Interests
-
-My research focus includes: **Information Theory**, **Cryptography**, **Digital Computing**, **Artificial Intelligence**, **Game Theory**, and **Switching Circuits**.
-
----
-
-*"I am a mathematician. I am interested in the fundamental limits on the rate at which information can be transmitted."*
+Please use the subject prefix `[Statistics TA]` and include your question in the email.
