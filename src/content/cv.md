@@ -5,16 +5,12 @@ experience:
   - role: "Research Assistant"
     institution: "TASSEL, NTU"
     period: "2024-"
-    description: "Working and studying on experimental projects to learn more about human behaviors."
+    description: "Working and studying on experimental projects to learn more about human behaviors. Feel free to sign up a TASSEL account and participate in our experiments!"
 education: []
 ---
 
-## Teaching
+## Teaching Assistant
+- Economics in the News: Micro Behavior (24F, 25F) 
 - Statistics with Recitation (26F)
-- R programming and statistical data analysis
-
-## Course Support
-- Lecture notes and weekly exercises
-- Example R code and datasets
-- Problem set solutions
-- Office hours and email support
+  - R programming and statistical data analysis
+- Introduction to Econometrics (27S)
