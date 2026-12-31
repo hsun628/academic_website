@@ -440,6 +440,10 @@ a:hover,
     border-color: var(--accent);
 }
 
+.sidebar-profile-copy {
+    margin-top: 1.25rem;
+}
+
 .sidebar-name {
     font-size: 1.5rem;
     font-weight: 800;

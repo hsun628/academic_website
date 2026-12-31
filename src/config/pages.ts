@@ -23,7 +23,7 @@ export const PAGES: PagesConfig = {
     },
     teaching: {
         title: "Teaching",
-        subtitle: "TA Courses and Teaching Materials.",
+        subtitle: "Teaching Materials for TA Sessions",
         isActive: true,
     },
     tags: {
