@@ -7,9 +7,9 @@ export const PAGES: PagesConfig = {
         isActive: true,
     },
     home: {
-        title: "About Me",
+        title: "About",
         subtitle: "",
-        isActive: false,
+        isActive: true,
     },
     blog: {
         title: "Blog",
