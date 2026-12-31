@@ -4,7 +4,7 @@ title: "First-year Grad student in NTU ECON"
 experience:
   - role: "Research Assistant"
     institution: "TASSEL, NTU"
-    period: "2024-"
+    period: "2024-Now"
     description: "Working and studying on experimental projects to learn more about human behaviors. Feel free to sign up a TASSEL account and participate in our experiments!"
 education: []
 ---
