@@ -16,11 +16,6 @@ export const PAGES: PagesConfig = {
         subtitle: "Academic publications and research work.",
         isActive: true,
     },
-    talks: {
-        title: "Talks & Presentations",
-        subtitle: "Presentations and academic talks.",
-        isActive: true,
-    },
     projects: {
         title: "Code & Projects",
         subtitle: "Teaching tools and programming projects.",

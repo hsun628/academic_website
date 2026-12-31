@@ -9,7 +9,8 @@ tags:
 external_url: "https://hsun628.github.io/26F_Stat_TA_Session/"
 ---
 
-## Course Website
+<details>
+<summary>Course Website</summary>
 
 This course website contains weekly TA session materials for Statistics with Recitation (26F).
 
@@ -20,7 +21,10 @@ This course website contains weekly TA session materials for Statistics with Rec
 
 Please use the subject prefix `[Statistics TA]` and include your question in the email.
 
-## Weekly Lecture Notes
+</details>
+
+<details>
+<summary>Weekly Lecture Notes</summary>
 
 - [Week 01: Installation and Basics of R](https://app.notion.com/p/26F-Stat-TA-Session-W1-38a5ce07e08e80cfa37becbfa8e267b5?source=copy_link) ([PDF](/courses/26f-stat-ta/files/w1.pdf))
 - [Week 02: Setup and A first look at datasets](https://app.notion.com/p/26F-Stat-TA-Session-W2-38b5ce07e08e8039a6e0df7bb5f44c68?source=copy_link) ([PDF](/courses/26f-stat-ta/files/w2.pdf))
@@ -36,7 +40,10 @@ Please use the subject prefix `[Statistics TA]` and include your question in the
 - [Week 13: Hypothesis Testing: t-test](https://app.notion.com/p/26F-Stat-TA-Session-W13-3d45ce07e08e8075bda3dab130cf5b16?source=copy_link) ([PDF](/courses/26f-stat-ta/files/w13.pdf))
 - [Week 14: ANOVA and Linear Regression](https://app.notion.com/p/26F-Stat-TA-Session-W14-3f55ce07e08e80caa32bdd0b0c21673f?source=copy_link) ([PDF](/courses/26f-stat-ta/files/w14.pdf))
 
-## Example Code
+</details>
+
+<details>
+<summary>Example Code</summary>
 
 Download the weekly R example code and accompanying datasets:
 
@@ -54,7 +61,10 @@ Download the weekly R example code and accompanying datasets:
 - [Week 13](/courses/26f-stat-ta/files/w13.zip)
 - [Week 14](/courses/26f-stat-ta/files/w14.zip)
 
-## Exercises
+</details>
+
+<details>
+<summary>Exercises</summary>
 
 Weekly exercises are available on the [course website](https://hsun628.github.io/26F_Stat_TA_Session/exercise/). PDF versions are stored alongside the course resources:
 
@@ -72,7 +82,10 @@ Weekly exercises are available on the [course website](https://hsun628.github.io
 - [Week 13](/courses/26f-stat-ta/files/w13_ex.pdf)
 - [Week 14](/courses/26f-stat-ta/files/w14_ex.pdf)
 
-## Problem Set Solutions
+</details>
+
+<details>
+<summary>Problem Set Solutions</summary>
 
 - [PS 01](/courses/26f-stat-ta/files/PS1_sol.pdf) · [R code](/courses/26f-stat-ta/files/ps1_code.zip)
 - [PS 02](/courses/26f-stat-ta/files/PS2_sol.pdf) · [R code](/courses/26f-stat-ta/files/ps2_code.zip)
@@ -81,7 +94,12 @@ Weekly exercises are available on the [course website](https://hsun628.github.io
 - [PS 05](/courses/26f-stat-ta/files/PS5_sol.pdf) · [R code](/courses/26f-stat-ta/files/ps5_code.zip)
 - [PS 06](/courses/26f-stat-ta/files/PS6_sol.pdf) · [R code](/courses/26f-stat-ta/files/ps6_code.zip)
 
-## Announcements
+</details>
+
+<details>
+<summary>Announcements</summary>
 
 - **2026-06-13:** Welcome to ECON2022! The TA session materials are available through the course website.
 - **2026-07-04:** PDF versions of the TA session notes and weekly exercises are now available.
+
+</details>

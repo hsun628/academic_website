@@ -11,6 +11,9 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
     <ul class="nav-links">
         {
             NAV_LINKS.filter((link) => {
+                if (/^https?:\/\//.test(link.href)) {
+                    return link.isActive !== false;
+                }
                 const isHome = link.href === "/";
                 const pageKey = isHome
                     ? "home"
@@ -20,11 +23,17 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/")
             }).map((link) => (
                 <li>
                     <a
-                        href={`${baseUrl}${link.href.replace(/^\/+/, "")}`}
+                        href={/^https?:\/\//.test(link.href)
+                            ? link.href
+                            : `${baseUrl}${link.href.replace(/^\/+/, "")}`}
+                        target={/^https?:\/\//.test(link.href) ? "_blank" : undefined}
+                        rel={/^https?:\/\//.test(link.href) ? "noopener noreferrer" : undefined}
                         class={`nav-link ${
-                            currentPath === `${baseUrl}${link.href.replace(/^\/+/, "")}` ||
-                            (link.href !== "/" &&
-                                currentPath.startsWith(`${baseUrl}${link.href.replace(/^\/+/, "")}`))
+                            /^https?:\/\//.test(link.href)
+                                ? "inactive"
+                                : currentPath === `${baseUrl}${link.href.replace(/^\/+/, "")}` ||
+                                (link.href !== "/" &&
+                                    currentPath.startsWith(`${baseUrl}${link.href.replace(/^\/+/, "")}`))
                                 ? "active"
                                 : "inactive"
                         }`}
