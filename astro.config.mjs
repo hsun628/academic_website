@@ -19,6 +19,6 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   site: 'https://hsun628.github.io',
-  base: '/academic-website',
+  base: '/academic_website',
   integrations: [sitemap()],
 });

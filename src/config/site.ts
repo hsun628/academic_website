@@ -1,13 +1,13 @@
 import type { SiteConfig, ThemeConfig, SettingsConfig, UmamiAnalyticsConfig, AnalyticsConfig } from "../types";
 
 export const SITE: SiteConfig = {
-    website: "https://hsun628.github.io/academic-website/",
+    website: "https://hsun628.github.io/academic_website/",
     author: "Edward Chen (陳品勳)",
     desc: "Personal academic website and teaching materials of Edward Chen.",
     title: "Edward Chen",
     ogImage: "profile.png",
     postPerPage: 5,
-    favicon: "/favicon.svg",
+    favicon: "/academic_website/favicon.svg",
     lang: "zh-TW",
 };
 

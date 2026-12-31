@@ -2,6 +2,9 @@
 import { NAV_LINKS, PAGES } from "../../config";
 
 const currentPath = Astro.url.pathname;
+const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+    ? import.meta.env.BASE_URL
+    : `${import.meta.env.BASE_URL}/`;
 ---
 
 <nav class="navbar">
@@ -17,11 +20,11 @@ const currentPath = Astro.url.pathname;
             }).map((link) => (
                 <li>
                     <a
-                        href={link.href}
+                        href={`${baseUrl}${link.href.replace(/^\/+/, "")}`}
                         class={`nav-link ${
-                            currentPath === link.href ||
+                            currentPath === `${baseUrl}${link.href.replace(/^\/+/, "")}` ||
                             (link.href !== "/" &&
-                                currentPath.startsWith(link.href))
+                                currentPath.startsWith(`${baseUrl}${link.href.replace(/^\/+/, "")}`))
                                 ? "active"
                                 : "inactive"
                         }`}

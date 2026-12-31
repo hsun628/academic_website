@@ -24,9 +24,14 @@ export function getListingItem(entry: any, collection?: string): ListingItem {
 
 export function getDetailItem(entry: any, collection: string): DetailItem {
     const listing = getListingItem(entry, collection);
+    const baseUrl = import.meta.env.BASE_URL.endsWith("/")
+        ? import.meta.env.BASE_URL
+        : `${import.meta.env.BASE_URL}/`;
     
     return {
         ...listing,
-        backHref: collection === 'posts' ? '/posts' : `/${collection}`,
+        backHref: collection === 'posts'
+            ? `${baseUrl}posts`
+            : `${baseUrl}${collection}`,
     };
 }

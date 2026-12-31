@@ -1,10 +1,15 @@
 import type { PagesConfig } from "../types";
 
 export const PAGES: PagesConfig = {
+    about: {
+        title: "About",
+        subtitle: "",
+        isActive: true,
+    },
     home: {
         title: "About Me",
         subtitle: "",
-        isActive: true,
+        isActive: false,
     },
     blog: {
         title: "Blog",
