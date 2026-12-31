@@ -18,12 +18,12 @@ export const PAGES: PagesConfig = {
     },
     projects: {
         title: "Code & Projects",
-        subtitle: "Teaching tools and programming projects.",
+        subtitle: "Recent Research Projects and Personal Projects.",
         isActive: true,
     },
     teaching: {
         title: "Teaching",
-        subtitle: "Academic courses and educational materials.",
+        subtitle: "TA Courses and Teaching Materials.",
         isActive: true,
     },
     tags: {
@@ -33,7 +33,7 @@ export const PAGES: PagesConfig = {
     },
     cv: {
         title: "Curriculum Vitae",
-        subtitle: "Academic and professional history.",
+        subtitle: "Academic CV.",
         isActive: true,
     },
 };

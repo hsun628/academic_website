@@ -2,10 +2,10 @@ import type { SiteConfig, ThemeConfig, SettingsConfig, UmamiAnalyticsConfig, Ana
 
 export const SITE: SiteConfig = {
     website: "https://hsun628.github.io/academic_website/",
-    author: "Edward Chen (陳品勳)",
-    desc: "Personal academic website and teaching materials of Edward Chen.",
-    title: "Edward Chen",
-    ogImage: "profile.png",
+    author: "hsun",
+    desc: "Personal academic website and teaching materials of hsun.",
+    title: "hsun",
+    ogImage: "profile.jpg",
     postPerPage: 5,
     favicon: "/academic_website/favicon.svg",
     lang: "zh-TW",
@@ -19,7 +19,7 @@ export const THEME_CONFIG: ThemeConfig = {
 
 export const SETTINGS: SettingsConfig = {
     showTagsInNavbar: true,
-    showRSSInFooter: true,
+    showRSSInFooter: false,
     addDevToolsInProduction: true,
 };
 

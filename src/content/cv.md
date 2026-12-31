@@ -1,11 +1,11 @@
 ---
-name: "Edward Chen (陳品勳)"
-title: "Statistics Teaching Assistant"
+name: "陳品勳 (Edward)"
+title: "First-year Grad student in NTU ECON"
 experience:
-  - role: "Teaching Assistant"
-    institution: "National Taiwan University"
-    period: "2026"
-    description: "Prepared R programming tutorials, weekly exercises, solutions, and course support materials for Statistics with Recitation."
+  - role: "Research Assistant"
+    institution: "TASSEL, NTU"
+    period: "2024-"
+    description: "Working and studying on experimental projects to learn more about human behaviors."
 education: []
 ---
 

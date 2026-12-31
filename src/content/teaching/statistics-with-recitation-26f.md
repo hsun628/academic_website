@@ -10,7 +10,7 @@ external_url: "https://hsun628.github.io/26F_Stat_TA_Session/"
 ---
 
 <details>
-<summary>Course Website</summary>
+<summary>Course Information</summary>
 
 This course website contains weekly TA session materials for Statistics with Recitation (26F).
 

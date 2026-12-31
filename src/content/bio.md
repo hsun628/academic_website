@@ -1,23 +1,18 @@
 ---
-name: "Edward Chen (陳品勳)"
-avatar: "profile.png"
-shortBio: "Teaching assistant for Statistics with Recitation at National Taiwan University."
+name: "陳品勳 (Edward)"
+avatar: "profile.jpg"
+shortBio: ""
 institution: "National Taiwan University"
 ---
 
-I am Edward Chen (陳品勳), a teaching assistant in statistics and R programming.
+Hi, I am 陳品勳 (Edward), a first-year graduate school student in economics department, NTU. My research interest is experimental economics (behavioral), along with related topics in market design.
 
-This website collects my teaching materials, course resources, and academic information. I am especially interested in making statistical concepts and computational workflows accessible through clear examples, exercises, and reproducible R code.
-
-## Current Teaching
-
-- Statistics with Recitation (26F)
-- Weekly R lecture notes, example code, exercises, solutions, and quizzes
+For TA session students, the contact information is listed below. All teaching materials and course resources can be found in the `teaching` page.
 
 ## Contact
 
 - Email: R15323005@ntu.edu.tw
-- Office hours: Tuesday 10:00-11:00 a.m.
+- Office hours: TBD
 - Location: Room 649, Social Science Building
 
-Please use the subject prefix `[Statistics TA]` and include your question in the email.
+If you would like to discuss any question with me, please email me with the subject prefix `[Econometrics TA]` and include your question.
