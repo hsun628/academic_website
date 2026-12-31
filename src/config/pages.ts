@@ -13,23 +13,23 @@ export const PAGES: PagesConfig = {
     },
     blog: {
         title: "Blog",
-        subtitle: "Thoughts on physics, philosophy, and music.",
-        isActive: false,
+        subtitle: "Notes, updates, and occasional reflections.",
+        isActive: true,
     },
     publications: {
         title: "Publications",
-        subtitle: "A collection of research papers and scientific articles.",
-        isActive: false,
+        subtitle: "Academic publications and research work.",
+        isActive: true,
     },
     talks: {
         title: "Talks & Presentations",
-        subtitle: "Public lectures, colloquia, and conference presentations.",
-        isActive: false,
+        subtitle: "Presentations and academic talks.",
+        isActive: true,
     },
     projects: {
         title: "Code & Projects",
-        subtitle: "Open source contributions and technological experiments.",
-        isActive: false,
+        subtitle: "Teaching tools and programming projects.",
+        isActive: true,
     },
     teaching: {
         title: "Teaching",
@@ -38,8 +38,8 @@ export const PAGES: PagesConfig = {
     },
     tags: {
         title: "Tags",
-        subtitle: "Explore content by topic.",
-        isActive: false,
+        subtitle: "Topics across teaching and academic work.",
+        isActive: true,
     },
     cv: {
         title: "Curriculum Vitae",

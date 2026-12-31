@@ -55,6 +55,7 @@ const jsonLd = {
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width" />
+        <meta name="color-scheme" content="light dark" />
         <link rel="icon" type="image/svg+xml" href={SITE.favicon} />
         <link rel="icon" href={`${baseUrl}favicon.ico`} sizes="any" />
         <meta name="generator" content={Astro.generator} />
@@ -193,6 +194,7 @@ const jsonLd = {
                 })();
 
                 document.documentElement.setAttribute("data-theme", theme);
+                document.documentElement.style.colorScheme = theme;
                 localStorage.setItem("theme", theme);
             }
 
@@ -210,6 +212,7 @@ const jsonLd = {
                             "data-theme",
                             next,
                         );
+                        document.documentElement.style.colorScheme = next;
                         localStorage.setItem("theme", next);
                     });
                 }

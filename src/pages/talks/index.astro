@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { PAGES } from "../../config";
+
+if (PAGES.talks.isActive === false) {
+    return Astro.redirect("/404");
+}
+---
+
+<BaseLayout title={PAGES.talks.title}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.talks.title}</h1>
+        <p class="page-subtitle">{PAGES.talks.subtitle}</p>
+    </header>
+
+    <div class="container-narrow prose">
+        <p>Conference talks, presentations, and academic seminars will be listed here.</p>
+    </div>
+</BaseLayout>

@@ -1,0 +1,19 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { PAGES } from "../../config";
+
+if (PAGES.publications.isActive === false) {
+    return Astro.redirect("/404");
+}
+---
+
+<BaseLayout title={PAGES.publications.title}>
+    <header class="page-header">
+        <h1 class="page-title">{PAGES.publications.title}</h1>
+        <p class="page-subtitle">{PAGES.publications.subtitle}</p>
+    </header>
+
+    <div class="container-narrow prose">
+        <p>Academic publications and research outputs will be listed here.</p>
+    </div>
+</BaseLayout>
