@@ -10,6 +10,30 @@ const teaching = defineCollection({
         description: z.string().optional(),
         tags: z.array(z.string()).optional(),
         external_url: z.string().url().optional(),
+        course_info: z.object({
+            ta: z.string(),
+            email: z.string(),
+            office_hours: z.string(),
+            location: z.string(),
+            email_prefix: z.string(),
+        }).optional(),
+        weeks: z.array(z.object({
+            week: z.number(),
+            title: z.string(),
+            notion: z.string().url(),
+            pdf: z.string(),
+            code: z.string(),
+            exercise: z.string(),
+        })).optional(),
+        problem_sets: z.array(z.object({
+            label: z.string(),
+            solution: z.string(),
+            code: z.string(),
+        })).optional(),
+        announcements: z.array(z.object({
+            date: z.string(),
+            text: z.string(),
+        })).optional(),
     }),
 });
 

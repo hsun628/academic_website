@@ -711,6 +711,218 @@ a:hover,
     margin: 2rem 0;
 }
 
+.course-section {
+    margin-top: 1.25rem;
+    padding: clamp(1.25rem, 3vw, 2rem);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    background: var(--surface);
+}
+
+.course-section-heading {
+    margin-bottom: 1.25rem;
+}
+
+.course-section-heading h2 {
+    margin: 0.15rem 0 0.35rem;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+
+.course-section-heading p {
+    margin: 0;
+    color: var(--muted);
+}
+
+.course-section-kicker,
+.week-number {
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.course-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+}
+
+.course-info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--background);
+}
+
+.course-info-item > span {
+    color: var(--muted);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.course-info-item a,
+.course-info-item strong {
+    color: var(--foreground);
+}
+
+.course-contact-note {
+    margin: 1rem 0 0;
+    color: var(--muted);
+}
+
+.week-nav {
+    display: flex;
+    gap: 0.55rem;
+    overflow-x: auto;
+    padding: 0.25rem 0.25rem 0.75rem;
+    margin: 0 -0.25rem 1.25rem;
+    scrollbar-width: thin;
+}
+
+.week-chip {
+    flex: 0 0 auto;
+    min-width: 3.25rem;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid var(--border);
+    border-radius: 9999px;
+    background: var(--background);
+    color: var(--foreground);
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 800;
+    text-decoration: none;
+    transition: border-color 0.2s ease, background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.week-chip:hover {
+    border-color: var(--accent);
+    background: var(--accent);
+    color: var(--background);
+    transform: translateY(-2px);
+}
+
+.week-resource-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.week-resource-card {
+    min-width: 0;
+    padding: 1.25rem;
+    border: 1px solid var(--border);
+    border-radius: 0.625rem;
+    background: var(--background);
+}
+
+.week-resource-card header {
+    min-height: 4.5rem;
+    margin-bottom: 1rem;
+}
+
+.week-resource-card h3 {
+    margin: 0.35rem 0 0;
+    font-size: 1.05rem;
+    line-height: 1.35;
+}
+
+.week-resource-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.45rem;
+}
+
+.week-resource-links a {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--border);
+    border-radius: 0.4rem;
+    color: var(--foreground);
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.week-resource-links a:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.resource-list,
+.announcement-list {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.resource-row,
+.announcement-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    background: var(--background);
+}
+
+.resource-row div {
+    display: flex;
+    gap: 1rem;
+}
+
+.resource-row a {
+    color: var(--foreground);
+    font-size: 0.875rem;
+    font-weight: 700;
+}
+
+.resource-row a:hover {
+    color: var(--accent);
+}
+
+.announcement-row {
+    align-items: flex-start;
+}
+
+.announcement-row time {
+    flex: 0 0 auto;
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.announcement-row p {
+    margin: 0;
+}
+
+@media (max-width: 640px) {
+    .course-info-grid,
+    .week-resource-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resource-row,
+    .announcement-row {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .resource-row div {
+        flex-wrap: wrap;
+    }
+}
+
 
 /* ===========================================
    SHARED COMPONENTS

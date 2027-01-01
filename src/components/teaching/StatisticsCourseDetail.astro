@@ -1,0 +1,160 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import BackLink from "../ui/BackLink.astro";
+import Tag from "../ui/Tag.astro";
+import Icon from "../ui/Icon.astro";
+
+interface Props {
+    entry: any;
+}
+
+const { entry } = Astro.props;
+const { title, institution, description, tags, external_url, course_info, weeks, problem_sets, announcements } = entry.data;
+const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+---
+
+<BaseLayout title={title} description={description} ogType="article">
+    <div class="flex justify-between items-center mb-4">
+        <BackLink href={`${baseUrl}teaching`} label="teaching" />
+        {external_url && (
+            <a href={external_url} target="_blank" rel="noopener noreferrer" class="link">
+                Course website
+            </a>
+        )}
+    </div>
+
+    <article>
+        <h1 class="page-title mb-3">{title}</h1>
+        <div class="card-meta mb-4">
+            <span class="flex items-center gap-1">
+                <Icon name="Institution" size={14} />
+                <span>{institution}</span>
+            </span>
+        </div>
+        {tags && tags.length > 0 && (
+            <div class="flex gap-2 flex-wrap mb-6">
+                {tags.map((tag: string) => <Tag name={tag} size="sm" />)}
+            </div>
+        )}
+
+        {course_info && (
+            <section class="course-section">
+                <div class="course-section-heading">
+                    <span class="course-section-kicker">Course information</span>
+                    <h2>TA office &amp; contact</h2>
+                </div>
+                <div class="course-info-grid">
+                    <div class="course-info-item">
+                        <span>TA</span>
+                        <strong>{course_info.ta}</strong>
+                    </div>
+                    <div class="course-info-item">
+                        <span>Email</span>
+                        <a href={`mailto:${course_info.email}`}>{course_info.email}</a>
+                    </div>
+                    <div class="course-info-item">
+                        <span>Office hours</span>
+                        <strong>{course_info.office_hours}</strong>
+                    </div>
+                    <div class="course-info-item">
+                        <span>Location</span>
+                        <strong>{course_info.location}</strong>
+                    </div>
+                </div>
+                <p class="course-contact-note">
+                    Please use <strong>{course_info.email_prefix}</strong> as the subject prefix and include your question in the email.
+                </p>
+            </section>
+        )}
+
+        {weeks && weeks.length > 0 && (
+            <section class="course-section">
+                <div class="course-section-heading">
+                    <span class="course-section-kicker">Weekly resources</span>
+                    <h2>Browse by week</h2>
+                    <p>Select a week to open its Notion lecture notes.</p>
+                </div>
+
+                <nav class="week-nav" aria-label="Weekly lecture notes">
+                    {weeks.map((item: any) => (
+                        <a
+                            href={item.notion}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="week-chip"
+                            aria-label={`Open Week ${item.week}: ${item.title}`}
+                        >
+                            <span>W{String(item.week).padStart(2, "0")}</span>
+                        </a>
+                    ))}
+                </nav>
+
+                <div class="week-resource-grid">
+                    {weeks.map((item: any) => (
+                        <article class="week-resource-card" id={`week-${item.week}`}>
+                            <header>
+                                <span class="week-number">Week {String(item.week).padStart(2, "0")}</span>
+                                <h3>{item.title}</h3>
+                            </header>
+                            <div class="week-resource-links">
+                                <a href={item.notion} target="_blank" rel="noopener noreferrer">
+                                    <span>Lecture notes</span>
+                                    <b aria-hidden="true">↗</b>
+                                </a>
+                                <a href={item.pdf} target="_blank" rel="noopener noreferrer">
+                                    <span>PDF</span>
+                                    <b aria-hidden="true">↓</b>
+                                </a>
+                                <a href={item.code}>
+                                    <span>R code &amp; data</span>
+                                    <b aria-hidden="true">↓</b>
+                                </a>
+                                <a href={item.exercise}>
+                                    <span>Exercise</span>
+                                    <b aria-hidden="true">↓</b>
+                                </a>
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        {problem_sets && problem_sets.length > 0 && (
+            <section class="course-section">
+                <div class="course-section-heading">
+                    <span class="course-section-kicker">Solutions</span>
+                    <h2>Problem sets</h2>
+                </div>
+                <div class="resource-list">
+                    {problem_sets.map((item: any) => (
+                        <article class="resource-row">
+                            <strong>{item.label}</strong>
+                            <div>
+                                <a href={item.solution}>Solution PDF</a>
+                                <a href={item.code}>R code</a>
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
+        )}
+
+        {announcements && announcements.length > 0 && (
+            <section class="course-section">
+                <div class="course-section-heading">
+                    <span class="course-section-kicker">Updates</span>
+                    <h2>Announcements</h2>
+                </div>
+                <div class="announcement-list">
+                    {announcements.map((item: any) => (
+                        <article class="announcement-row">
+                            <time datetime={item.date}>{item.date}</time>
+                            <p>{item.text}</p>
+                        </article>
+                    ))}
+                </div>
+            </section>
+        )}
+    </article>
+</BaseLayout>
