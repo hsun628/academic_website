@@ -1,6 +1,5 @@
 ---
 import { getCollection } from "astro:content";
-import BaseDetail from "../../layouts/BaseDetail.astro";
 import StatisticsCourseDetail from "../../components/teaching/StatisticsCourseDetail.astro";
 
 export async function getStaticPaths() {
@@ -14,8 +13,4 @@ export async function getStaticPaths() {
 const { entry } = Astro.props;
 ---
 
-{entry.id === "statistics-with-recitation-26f" ? (
-    <StatisticsCourseDetail entry={entry} />
-) : (
-    <BaseDetail collection="teaching" id={entry.id} />
-)}
+<StatisticsCourseDetail entry={entry} />
