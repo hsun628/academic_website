@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { title, institution, description, tags, external_url, course_overview, course_materials, course_info, weeks, problem_sets } = entry.data;
+const { title, institution, description, tags, external_url, course_materials, course_info, weeks, problem_sets } = entry.data;
 const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
 ---
@@ -38,16 +38,6 @@ const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
             </div>
         )}
 
-        {course_overview && (
-            <section class="course-section">
-                <div class="course-section-heading">
-                    <span class="course-section-kicker">Course overview</span>
-                    <h2>About this course</h2>
-                </div>
-                <p>{course_overview}</p>
-            </section>
-        )}
-
         {course_info && (
             <section class="course-section">
                 <div class="course-section-heading">
@@ -67,10 +57,12 @@ const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
                         <span>Office hours</span>
                         <strong>{course_info.office_hours}</strong>
                     </div>
-                    <div class="course-info-item">
-                        <span>Location</span>
-                        <strong>{course_info.location}</strong>
-                    </div>
+                    {course_info.location && (
+                        <div class="course-info-item">
+                            <span>Location</span>
+                            <strong>{course_info.location}</strong>
+                        </div>
+                    )}
                 </div>
                 <p class="course-contact-note">
                     Please use <strong>{course_info.email_prefix}</strong> as the subject prefix and include your question in the email.
