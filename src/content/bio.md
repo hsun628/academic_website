@@ -1,7 +1,7 @@
 ---
 name: "陳品勳 (Edward)"
 avatar: "profile.jpg"
-shortBio: "You can call also me hsun"
+shortBio: "You can also call me hsun"
 institution: "National Taiwan University"
 ---
 
