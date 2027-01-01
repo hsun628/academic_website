@@ -34,9 +34,6 @@ problem_sets:
   - { label: "PS 04", solution: "/courses/26f-stat-ta/files/PS4_sol.pdf", code: "/courses/26f-stat-ta/files/ps4_code.zip" }
   - { label: "PS 05", solution: "/courses/26f-stat-ta/files/PS5_sol.pdf", code: "/courses/26f-stat-ta/files/ps5_code.zip" }
   - { label: "PS 06", solution: "/courses/26f-stat-ta/files/PS6_sol.pdf", code: "/courses/26f-stat-ta/files/ps6_code.zip" }
-announcements:
-  - { date: "2026-06-13", text: "Welcome to ECON2022! The TA session materials are available through the course website." }
-  - { date: "2026-07-04", text: "PDF versions of the TA session notes and weekly exercises are now available." }
 ---
 
 This course website contains weekly TA session materials for Statistics with Recitation (26F).
