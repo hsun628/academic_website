@@ -12,5 +12,5 @@ course_info:
   email: "R15323005@ntu.edu.tw"
   office_hours: "TBA"
   location: "Room 649, Social Science Building"
-  email_prefix: "[Statistics TA]"
+  email_prefix: "[Econometrics TA]"
 ---
