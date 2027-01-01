@@ -9,7 +9,7 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { title, institution, description, tags, external_url, course_info, weeks, problem_sets } = entry.data;
+const { title, institution, description, tags, external_url, course_overview, course_materials, course_info, weeks, problem_sets } = entry.data;
 const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
 const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
 ---
@@ -36,6 +36,16 @@ const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
             <div class="flex gap-2 flex-wrap mb-6">
                 {tags.map((tag: string) => <Tag name={tag} size="sm" />)}
             </div>
+        )}
+
+        {course_overview && (
+            <section class="course-section">
+                <div class="course-section-heading">
+                    <span class="course-section-kicker">Course overview</span>
+                    <h2>About this course</h2>
+                </div>
+                <p>{course_overview}</p>
+            </section>
         )}
 
         {course_info && (
@@ -65,6 +75,16 @@ const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
                 <p class="course-contact-note">
                     Please use <strong>{course_info.email_prefix}</strong> as the subject prefix and include your question in the email.
                 </p>
+            </section>
+        )}
+
+        {course_materials && (
+            <section class="course-section">
+                <div class="course-section-heading">
+                    <span class="course-section-kicker">Resources</span>
+                    <h2>Course Materials</h2>
+                </div>
+                <p>{course_materials}</p>
             </section>
         )}
 

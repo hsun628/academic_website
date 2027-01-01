@@ -10,6 +10,8 @@ const teaching = defineCollection({
         description: z.string().optional(),
         tags: z.array(z.string()).optional(),
         external_url: z.string().url().optional(),
+        course_overview: z.string().optional(),
+        course_materials: z.string().optional(),
         course_info: z.object({
             ta: z.string(),
             email: z.string(),
