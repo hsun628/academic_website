@@ -11,6 +11,7 @@ interface Props {
 const { entry } = Astro.props;
 const { title, institution, description, tags, external_url, course_info, weeks, problem_sets } = entry.data;
 const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_URL : `${import.meta.env.BASE_URL}/`;
+const withBase = (path: string) => `${baseUrl}${path.replace(/^\/+/, "")}`;
 ---
 
 <BaseLayout title={title} description={description} ogType="article">
@@ -87,15 +88,15 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_UR
                                     <span>Lecture notes</span>
                                     <b aria-hidden="true">↗</b>
                                 </a>
-                                <a href={item.pdf} target="_blank" rel="noopener noreferrer">
+                                <a href={withBase(item.pdf)} target="_blank" rel="noopener noreferrer">
                                     <span>PDF</span>
                                     <b aria-hidden="true">↓</b>
                                 </a>
-                                <a href={item.code}>
+                                <a href={withBase(item.code)}>
                                     <span>R code &amp; data</span>
                                     <b aria-hidden="true">↓</b>
                                 </a>
-                                <a href={item.exercise}>
+                                <a href={withBase(item.exercise)}>
                                     <span>Exercise</span>
                                     <b aria-hidden="true">↓</b>
                                 </a>
@@ -117,8 +118,8 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_UR
                         <article class="resource-row">
                             <strong>{item.label}</strong>
                             <div>
-                                <a href={item.solution}>Solution PDF</a>
-                                <a href={item.code}>R code</a>
+                                <a href={withBase(item.solution)}>Solution PDF</a>
+                                <a href={withBase(item.code)}>R code</a>
                             </div>
                         </article>
                     ))}
