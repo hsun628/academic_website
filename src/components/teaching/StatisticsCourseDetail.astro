@@ -71,23 +71,9 @@ const baseUrl = import.meta.env.BASE_URL.endsWith("/") ? import.meta.env.BASE_UR
             <section class="course-section">
                 <div class="course-section-heading">
                     <span class="course-section-kicker">Weekly resources</span>
-                    <h2>Browse by week</h2>
-                    <p>Select a week to open its Notion lecture notes.</p>
+                    <h2>Weekly Materials</h2>
+                    <p>View and Download the Lecture Notes, Datasets, and Exercises</p>
                 </div>
-
-                <nav class="week-nav" aria-label="Weekly lecture notes">
-                    {weeks.map((item: any) => (
-                        <a
-                            href={item.notion}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            class="week-chip"
-                            aria-label={`Open Week ${item.week}: ${item.title}`}
-                        >
-                            <span>W{String(item.week).padStart(2, "0")}</span>
-                        </a>
-                    ))}
-                </nav>
 
                 <div class="week-resource-grid">
                     {weeks.map((item: any) => (
